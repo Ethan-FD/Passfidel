@@ -1,0 +1,59 @@
+# PassFidel
+
+> PassFidel crée des cartes de fidélité digitales Apple Wallet et Google Wallet sans application à télécharger, prêtes en 48h, pour les commerces de proximité à Cambrai, dans le Nord (59) et les Hauts-de-France.
+
+## Informations générales
+- **Nom** : PassFidel
+- **Site web** : https://passfidel.fr/
+- **E-mail** : contact@passfidel.fr
+- **Zone d'intervention** : Cambrai (59400) et le Cambrésis en priorité, département du Nord (Valenciennes, Douai, Lille, Caudry) et région Hauts-de-France (Arras, Saint-Quentin).
+- **Délai de mise en place** : 48 heures (avec kit comptoir A5 et sticker vitrine fournis en PDF haute définition).
+- **Compatibilité** : Apple Wallet et Google Wallet (natifs sur smartphone, aucune application à télécharger).
+
+## Formules et tarifs (HT)
+Toutes les formules sont sans engagement, avec 2 mois offerts en facturation annuelle.
+
+- **Essentiel** : 25 € HT/mois (ou 250 € HT/an)
+  - Clients illimités, carte à tampons ou points personnalisée (photo en fond de carte) sur Apple et Google Wallet.
+  - Accès scanner illimités, notifications push pour les temps forts.
+  - 1 relance automatique au choix (client inactif, palier de visites, récompense bientôt expirée).
+  - Parrainage, coupon de première visite et export CSV du fichier client.
+
+- **Pro** (la plus populaire) : 45 € HT/mois (ou 450 € HT/an)
+  - Tout le contenu de la formule Essentiel.
+  - Cartes et notifications push illimitées.
+  - Toutes les relances automatiques en parallèle et segmentation avancée.
+  - Demande d'avis Google envoyée le soir de la visite.
+  - Cartes cadeaux, forfaits prépayés, statistiques détaillées et support prioritaire.
+
+- **Réseau (Multi-boutiques)** : à partir de 65 € HT/mois pour 2 boutiques (+10 € HT/mois par boutique supplémentaire).
+  - Tout le contenu de la formule Pro inclus.
+  - Une seule carte commune à tout le réseau, un compte et un QR Code par boutique.
+  - Suivi des performances par point de vente et fichier client commun.
+
+## Comment ça fonctionne
+1. **Design sur mesure** : configuration de la carte aux couleurs du commerce et selon ses règles.
+2. **Scan en caisse** : le client scanne le QR code du chevalet de comptoir avec son appareil photo et ajoute la carte en un clic.
+3. **Tampons instantanés** : chaque visite est validée d'un scan rapide depuis un téléphone ou une tablette en caisse.
+4. **Relances ciblées** : envoi de messages sur l'écran de verrouillage du client pour le faire revenir.
+
+## Commerces concernés
+Boulangeries, pâtisseries, cafés, salons de coiffure, instituts de beauté, cavistes, épiceries de quartier et autres commerces de proximité.
+
+## Chiffres clés
+- +30 % de visites répétées en moyenne avec Apple & Google Wallet (Source : Étude Rewardly, 2026).
+- 10× plus lues que les e-mails pour les relances sur écran de verrouillage (Source : Benchmark MoEngage).
+- 65 % des Français préfèrent regrouper leurs cartes dans le Wallet (Source : Ifop / Captain Wallet).
+
+## Questions fréquentes (FAQ)
+- **Faut-il télécharger une application ?** Non, tout se passe via Apple Wallet ou Google Wallet, déjà natifs sur les smartphones.
+- **Comment valide-t-on un tampon ?** En flashant le QR code de la carte du client avec son propre téléphone ou sa tablette en caisse.
+- **Mes employés peuvent-ils tous scanner depuis leur propre téléphone ?** Oui, chaque membre de l'équipe peut utiliser son smartphone ou une tablette en caisse sans installation lourde.
+- **Que fait-on pour les clients âgés qui n'ont pas de smartphone ?** Vous pouvez conserver quelques cartes papier ou retrouver leur fiche directement depuis l'interface caisse avec leur nom ou numéro de téléphone.
+- **Intervenez-vous uniquement à Cambrai ou aussi dans le Nord et les Hauts-de-France ?** PassFidel accompagne en priorité les commerces de proximité à Cambrai et dans le Cambrésis, mais intervient également dans tout le Nord (Valenciennes, Douai, Lille, Caudry) et les Hauts-de-France (Arras, Saint-Quentin), avec mise en place complète en 48h.
+
+## Pages
+- [Accueil](https://passfidel.fr/)
+- [Démonstration interactive](https://passfidel.fr/demo.html) : simulateur en 5 étapes (configurer la carte, la distribuer par QR code, valider les passages en caisse, envoyer une relance, suivre les statistiques)
+- [FAQ](https://passfidel.fr/faq.html) : 34 réponses sur la carte de fidélité digitale Apple Wallet et Google Wallet (fonctionnement, tarifs Essentiel 25 € / Pro 45 € / Réseau 65 € HT par mois, mise en place en 48 h, relances, statistiques, données, zone d’intervention)
+- [Mentions légales et confidentialité](https://passfidel.fr/mentions-legales.html)

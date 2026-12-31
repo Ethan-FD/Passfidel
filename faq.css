@@ -1,0 +1,49 @@
+/* PassFidel – page FAQ. Classes préfixées f- */
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:100;text-decoration:none;font-weight:600}
+.skip:focus{left:12px}
+.f-crumbs{padding-top:22px;font-size:.85rem;color:var(--muted)}
+.f-crumbs ol{display:flex;gap:8px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.f-crumbs li+li::before{content:"›";margin-right:8px;opacity:.6}
+.f-crumbs a{color:var(--muted);text-decoration:none}
+.f-crumbs a:hover{color:var(--accent)}
+.f-hero{padding:clamp(24px,4vw,48px) 0 18px;max-width:56rem}
+.f-hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin:10px 0 16px;letter-spacing:-.03em}
+.f-lead{color:var(--muted);font-size:1.06rem}
+.f-brief{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
+.f-brief li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.84rem;color:var(--muted)}
+.f-brief strong{display:block;color:var(--ink);font:700 1rem var(--fd);margin-bottom:2px}
+.f-tools{display:grid;gap:14px;margin:26px 0 6px}
+.f-search label{display:block;font:600 .78rem var(--fm);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+.f-search input{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--sh-sm)}
+.f-chips{display:flex;gap:8px;flex-wrap:wrap}
+.f-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font:600 .85rem var(--fb);transition:border-color .2s,color .2s}
+.f-chip span{font:500 .72rem var(--fm);color:var(--muted);background:var(--surface-subtle);border-radius:99px;padding:1px 7px}
+.f-chip:hover{border-color:var(--accent);color:var(--accent)}
+.f-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.f-count{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.f-cat{padding:34px 0 0;scroll-margin-top:90px}
+.f-cat h2{font-size:clamp(1.4rem,2.8vw,1.9rem);letter-spacing:-.025em}
+.f-cat-intro{color:var(--muted);margin:6px 0 16px}
+.f-list{display:grid;gap:10px}
+.f-item summary{padding-block:16px}
+.f-item summary h3{display:inline;font:700 1rem/1.45 var(--fd);letter-spacing:0;margin:0}
+.f-ans{padding-bottom:16px;color:var(--muted)}
+.f-ans p,.f-ans ul,.f-ans ol{margin:0 0 10px}
+.f-ans ul,.f-ans ol{padding-left:1.2rem;display:grid;gap:6px}
+.f-ans strong{color:var(--ink)}
+.f-ans a{color:var(--accent)}
+.f-fig{max-width:640px;margin:14px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.f-fig img{display:block;width:100%;height:auto}
+.f-fig figcaption{padding:10px 14px;font-size:.82rem;color:var(--muted)}
+.f-meta{margin:6px 0 0!important}
+.f-copy{background:none;border:0;padding:0;color:var(--accent);font:600 .8rem var(--fb);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.f-item:target{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent)}
+.f-none{margin-top:28px;padding:18px;border-radius:14px;background:var(--surface-subtle);color:var(--muted)}
+.f-cta{margin:56px 0 clamp(40px,6vw,72px);padding:clamp(22px,4vw,36px);border-radius:24px;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 60%,#0f172a));color:#fff;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.f-cta h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin-bottom:6px}
+.f-cta p{opacity:.92;max-width:34rem}
+.f-cta a:not(.btn){color:#fff}
+.f-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.f-cta .btn.accent{background:#fff;background-image:none;color:#0f172a;box-shadow:none}
+.f-cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+@media (max-width:560px){.f-count{margin-left:0;width:100%}}

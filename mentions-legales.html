@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mentions légales et confidentialité – PassFidel</title>
+<meta name="description" content="Mentions légales, politique de confidentialité et gestion des données personnelles (RGPD) du site PassFidel à Cambrai.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="Mentions légales – PassFidel">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="logo-passfidel.png">
+<link rel="icon" type="image/png" sizes="48x48" href="logo-passfidel.png">
+<link rel="icon" type="image/png" sizes="192x192" href="logo-passfidel.png">
+<link rel="apple-touch-icon" sizes="180x180" href="logo-passfidel.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-subtle: #f1f5f9;
+  --ink: #090d16;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-ink: #ffffff;
+  --signal: #ea580c;
+  --ok: #059669;
+  --tint: #eff6ff;
+  --fd: "Bricolage Grotesque", system-ui, sans-serif;
+  --fb: "Plus Jakarta Sans", system-ui, sans-serif;
+  --fm: "JetBrains Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg: #030712;
+    --surface: #0f172a;
+    --surface-subtle: #1e293b;
+    --ink: #f8fafc;
+    --muted: #94a3b8;
+    --line: #1e293b;
+    --accent: #3b82f6;
+    --accent-hover: #60a5fa;
+    --accent-ink: #030712;
+    --signal: #f97316;
+    --ok: #34d399;
+    --tint: #0f172a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg: #030712;
+  --surface: #0f172a;
+  --surface-subtle: #1e293b;
+  --ink: #f8fafc;
+  --muted: #94a3b8;
+  --line: #1e293b;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-ink: #030712;
+  --signal: #f97316;
+  --ok: #34d399;
+  --tint: #0f172a;
+  color-scheme: dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));transition:background-color .2s,color .2s;min-height:100vh;display:flex;flex-direction:column}
+
+h1,h2,h3{font-family:var(--fd);line-height:1.15;margin:0;letter-spacing:-.03em}
+h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:800}
+h2{font-size:clamp(1.3rem,2.5vw,1.6rem);font-weight:700}
+p{margin:0} a{color:inherit}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px;width:100%}
+.label{font:600 .72rem var(--fm);text-transform:uppercase;letter-spacing:.15em;color:var(--accent)}
+.note{font-size:0.85rem;color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .92rem var(--fb);padding:12px 22px;border-radius:10px;border:1px solid transparent;background:var(--ink);color:var(--bg);text-decoration:none;cursor:pointer;transition:all .2s cubic-bezier(0.16,1,0.3,1);box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.btn.accent{background:var(--accent);color:var(--accent-ink);box-shadow:0 4px 14px color-mix(in srgb, var(--accent) 30%, transparent)}
+.btn.accent:hover{background:var(--accent-hover)}
+.btn.ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{background:var(--surface-subtle)}
+.btn.sm{padding:8px 16px;font-size:.85rem;border-radius:8px}
+
+.theme-toggle{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:1rem;transition:background .2s,transform .15s}
+.theme-toggle:hover{background:var(--surface-subtle);transform:translateY(-1px)}
+
+/* HEADER */
+header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--bg) 85%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:800 1.15rem var(--fd);text-decoration:none;display:flex;align-items:center;gap:12px}
+.logo-img{width:40px;height:40px;border-radius:10px;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+nav.main{display:flex;gap:12px;align-items:center}
+
+/* LEGAL CONTENT */
+main{flex:1;padding-block:clamp(36px,6vw,64px)}
+.legal{max-width:780px}
+.back{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;color:var(--accent);margin-bottom:24px;font-size:.95rem;transition:transform .15s}
+.back:hover{transform:translateX(-3px)}
+
+.legal-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,36px);margin-top:28px;display:grid;gap:28px;box-shadow:0 8px 24px rgba(0,0,0,.03)}
+.legal-section{display:grid;gap:10px}
+.legal-section:not(:last-child){padding-bottom:24px;border-bottom:1px solid var(--line)}
+.legal-section p,.legal-section li{color:var(--muted);font-size:.95rem}
+.legal-section strong{color:var(--ink)}
+.legal-section a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.legal-section ul{margin:4px 0 0;padding-left:20px;display:grid;gap:6px}
+
+/* HIGHLIGHT FOR FIELDS TO COMPLETE */
+.todo-badge{display:inline-block;font:600 .82rem var(--fm);color:var(--signal);background:color-mix(in srgb, var(--signal) 12%, transparent);border:1px dashed color-mix(in srgb, var(--signal) 45%, transparent);padding:2px 8px;border-radius:6px;margin-inline:2px}
+
+.bottom-back{margin-top:32px;display:flex;justify-content:flex-start}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding-block:36px;background:var(--surface);margin-top:auto}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;align-items:center}
+footer p{color:var(--muted);font-size:.88rem}
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --line: #e2e8f0;
+  --ink: #090d16;
+  --ink-2: #334155;
+  --accent: #2563eb;
+  --plum: #0f172a;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+.site-header {
+  background: rgba(248, 250, 252, 0.92);
+  border-bottom: 1px solid var(--line);
+}
+.site-footer {
+  background: #f1f5f9;
+  border-top: 1px solid var(--line);
+}
+
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="logo-passfidel.png" width="40" height="40" onerror="this.src='https://placehold.co/80x80/2563eb/ffffff?text=PF'" alt="Logo PassFidel" class="logo-img">
+      PassFidel
+    </a>
+    <nav class="main" aria-label="Navigation">
+      <a href="index.html" class="btn ghost sm">← Retour à l'accueil</a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Mode clair / sombre">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap legal">
+    <a class="back" href="index.html">← Retour à l'accueil</a>
+    
+    <h1 style="margin-top:8px">Mentions légales et confidentialité</h1>
+    <p class="note" style="margin-top:10px">Dernière mise à jour : <span id="legal-date">10 décembre 2026</span></p>
+
+    <div class="legal-card">
+      <!-- 1. ÉDITEUR DU SITE -->
+      <section class="legal-section">
+        <h2>1. Éditeur du site</h2>
+        <p>Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN), il est précisé aux utilisateurs du site <strong>PassFidel</strong> l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi :</p>
+        <p>Le présent site est édité par l'entreprise individuelle <strong>Ethan D.</strong> (nom commercial : <strong>PassFidel</strong>), immatriculée sous le numéro SIRET <span class="todo-badge">[À COMPLÉTER : ex. 921 456 789 00012]</span>.</p>
+        <p>Siège social : <span class="todo-badge">[À COMPLÉTER : 12 rue de Paris, 59400 Cambrai, France]</span></p>
+        <p>Directeur de la publication : <strong>Ethan D.</strong></p>
+        <p>Contact e-mail : <a href="mailto:contact@passfidel.fr" data-email>contact@passfidel.fr</a></p>
+        <p>Téléphone : <span class="todo-badge">[À COMPLÉTER : +33 (0)6 12 34 56 78]</span></p>
+      </section>
+
+      <!-- 2. HÉBERGEMENT -->
+      <section class="legal-section">
+        <h2>2. Hébergement</h2>
+        <p>Le site <strong>PassFidel</strong> est hébergé par la société <strong>GitHub Inc.</strong>, dont le siège social est situé au 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.</p>
+      </section>
+
+      <!-- 3. DONNÉES PERSONNELLES ET RGPD -->
+      <section class="legal-section">
+        <h2>3. Données personnelles et RGPD</h2>
+        <p>Les informations recueillies via le formulaire de demande de devis (nom, nom du commerce, adresse e-mail, numéro de téléphone et description du projet) sont enregistrées par <strong>PassFidel</strong> uniquement pour l'établissement de devis personnalisés et la gestion de la relation commerciale.</p>
+        <p>Elles sont conservées pendant une durée maximale de <strong>3 ans</strong> à compter du dernier contact commercial, et ne sont en aucun cas vendues, louées ou cédées à des tiers.</p>
+        <p>Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi « Informatique et Libertés », vous disposez des droits suivants sur vos données :</p>
+        <ul>
+          <li>Droit d'accès, de rectification et de mise à jour de vos données ;</li>
+          <li>Droit à l'effacement (« droit à l'oubli ») et à la limitation du traitement ;</li>
+          <li>Droit d'opposition au traitement de vos données pour des motifs légitimes.</li>
+        </ul>
+        <p>Pour exercer ces droits, il vous suffit d'envoyer un e-mail à <a href="mailto:contact@passfidel.fr" data-email>contact@passfidel.fr</a>. Si vous estimez que vos droits ne sont pas respectés après nous avoir contactés, vous pouvez adresser une réclamation auprès de la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>).</p>
+      </section>
+
+      <!-- 4. PROPRIÉTÉ INTELLECTUELLE -->
+      <section class="legal-section">
+        <h2>4. Propriété intellectuelle</h2>
+        <p>L'ensemble des éléments présents sur le site <strong>PassFidel</strong> (code source, textes, graphismes, maquettes de cartes de fidélité, icônes et logo) est la propriété exclusive de son éditeur, sauf mention contraire.</p>
+        <p>Toute reproduction, représentation, modification ou adaptation totale ou partielle de ces éléments, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation écrite préalable de l'éditeur.</p>
+      </section>
+
+      <!-- 5. COOKIES ET TRACEURS -->
+      <section class="legal-section">
+        <h2>5. Cookies et traceurs</h2>
+        <p>Le site <strong>PassFidel</strong> n'utilise aucun cookie publicitaire ni outil de suivi comportemental.</p>
+        <p>Seul le stockage local du navigateur (<code>localStorage</code>) est utilisé de manière strictement technique pour mémoriser votre préférence d'affichage (mode clair ou mode sombre). Par ailleurs, le site charge des polices de caractères distantes via <strong>Google Fonts</strong> afin d'assurer le confort de lecture.</p>
+      </section>
+
+      <!-- 6. MÉDIATION ET DROIT APPLICABLE -->
+      <section class="legal-section">
+        <h2>6. Médiation et droit applicable</h2>
+        <p>Les présentes mentions légales sont soumises au <strong>droit français</strong>. En cas de litige relatif à l'interprétation ou à l'exécution des présentes, et à défaut de résolution amiable préalable entre les parties, les tribunaux français compétents seront seuls saisis.</p>
+      </section>
+    </div>
+
+    <div class="bottom-back">
+      <a href="index.html" class="btn accent">← Retour à l'accueil</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="logo-passfidel.png" width="40" height="40" onerror="this.src='https://placehold.co/80x80/2563eb/ffffff?text=PF'" alt="Logo PassFidel" class="logo-img">
+      PassFidel
+    </a>
+    <p>Près de Cambrai (Nord) — <a href="mailto:contact@passfidel.fr" data-email>contact@passfidel.fr</a></p>
+    <p><a href="mentions-legales.html">Mentions légales</a> — © <span id="year">2026</span> PassFidel</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var CONTACT_EMAIL="contact@passfidel.fr";
+  function $(id){return document.getElementById(id);}
+  function each(s,f){Array.prototype.forEach.call(document.querySelectorAll(s),f);}
+
+  /* THEME CLAIR / SOMBRE */
+  var themeBtn=$("theme-toggle"),root=document.documentElement;
+  function applyTheme(t){
+    root.setAttribute("data-theme",t);
+    try{localStorage.setItem("pf-theme",t);}catch(e){}
+    if(themeBtn)themeBtn.textContent=t==="dark"?"☀️":"🌙";
+  }
+  var savedTheme=null;
+  try{savedTheme=localStorage.getItem("pf-theme");}catch(e){}
+  if(!savedTheme){
+    savedTheme=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";
+  }
+  applyTheme(savedTheme);
+  if(themeBtn)themeBtn.addEventListener("click",function(){
+    applyTheme(root.getAttribute("data-theme")==="dark"?"light":"dark");
+  });
+
+  if($("year"))$("year").textContent=new Date().getFullYear();
+  each("[data-email]",function(a){a.textContent=CONTACT_EMAIL;a.href="mailto:"+CONTACT_EMAIL;});
+})();
+</script>
+</body>
+</html>

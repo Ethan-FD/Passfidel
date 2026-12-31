@@ -1,0 +1,99 @@
+/* PassFidel – couche « pro » : affine le rendu sans changer l'identité (bleu, orange, Bricolage Grotesque).
+   Chargée après style.css sur toutes les pages. */
+:root{
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sh-sm:0 1px 2px rgba(15,23,42,.05),0 1px 1px rgba(15,23,42,.03);
+  --sh-md:0 10px 28px -12px rgba(15,23,42,.16),0 2px 6px rgba(15,23,42,.05);
+  --sh-lg:0 30px 60px -26px rgba(37,99,235,.4),0 12px 24px -14px rgba(15,23,42,.2);
+}
+html{scroll-padding-top:84px}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-size:16.5px;line-height:1.62;
+  background-image:radial-gradient(60% 38% at 85% -8%,color-mix(in srgb,var(--accent) 11%,transparent),transparent),radial-gradient(42% 28% at -4% 2%,color-mix(in srgb,var(--signal) 7%,transparent),transparent);
+  background-repeat:no-repeat}
+::selection{background:color-mix(in srgb,var(--accent) 25%,transparent)}
+h1,h2{text-wrap:balance}
+p{text-wrap:pretty}
+
+/* en-tête et pied de page sur toute la largeur */
+header.top,footer{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+header.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:saturate(1.5) blur(16px);backdrop-filter:saturate(1.5) blur(16px);border-bottom:1px solid color-mix(in srgb,var(--line) 85%,transparent);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 12px 30px -20px rgba(15,23,42,.45)}
+.brand{font-weight:800;letter-spacing:-.02em}
+nav.main a:not(.btn){position:relative;color:var(--muted);font-weight:600;font-size:.9rem;text-decoration:none;padding:6px 2px;transition:color .2s}
+nav.main a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav.main a:not(.btn):hover,nav.main a[aria-current="page"]{color:var(--ink)}
+nav.main a:not(.btn):hover::after,nav.main a[aria-current="page"]::after{transform:scaleX(1)}
+
+/* boutons */
+.btn{letter-spacing:.005em;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s}
+/* Bouton bleu : la couleur de fond change seule au survol. Le reflet est une image à part, qui ne bouge pas, pour éviter tout clignotement. */
+.btn.accent{background-color:var(--accent);background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0));box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 8px 18px -8px color-mix(in srgb,var(--accent) 70%,transparent)}
+.btn.accent:hover{background-color:var(--accent-hover);background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0));box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 14px 26px -10px color-mix(in srgb,var(--accent) 75%,transparent)}
+.btn:active{transform:translateY(0) scale(.985)}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 65%,transparent);outline-offset:3px}
+
+/* sections */
+section{padding-block:clamp(56px,8vw,104px)}
+.sec-head{max-width:46rem;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head h2{letter-spacing:-.035em}
+.sec-head p{color:var(--muted);font-size:1.06rem;margin-top:12px}
+.label{display:inline-flex;align-items:center;gap:8px}
+.label::before{content:"";width:18px;height:2px;border-radius:2px;background:var(--signal)}
+.band{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:linear-gradient(180deg,color-mix(in srgb,var(--surface-subtle) 70%,transparent),color-mix(in srgb,var(--surface-subtle) 35%,transparent));border-block:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+
+/* hero */
+.hero{padding-block:clamp(48px,8vw,104px)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.2rem);letter-spacing:-.04em;line-height:1.04}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#38bdf8));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:1.14rem;color:var(--muted);max-width:34rem}
+.tag{border-radius:999px;background:color-mix(in srgb,var(--surface) 80%,transparent);border:1px solid var(--line);box-shadow:var(--sh-sm)}
+.phone,.live-phone,.how-phone{box-shadow:var(--sh-lg)}
+
+/* cartes */
+.pf-card,.offer,.kit-card,.stat-card,.compare-col,.testimonial,.demo-panel,.cashier-box,.about{border-radius:20px;border:1px solid color-mix(in srgb,var(--line) 90%,transparent);box-shadow:var(--sh-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .25s}
+.pf-card:hover,.stat-card:hover,.kit-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.stat-val{background:linear-gradient(100deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#38bdf8));-webkit-background-clip:text;background-clip:text;color:transparent}
+.offer{padding:clamp(22px,3vw,32px)}
+.offer:hover{box-shadow:var(--sh-md)}
+.offer.featured{box-shadow:var(--sh-lg);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+@media (min-width:961px){.offer.featured{transform:translateY(-8px)}}
+.offer-features li{line-height:1.5}
+.price{letter-spacing:-.03em}
+.billing-toggle{border-radius:999px}
+
+/* kit comptoir : photo du chevalet */
+.kit-photo{padding:14px;gap:10px}
+.kit-fig{margin:0;width:100%}
+.kit-fig img{display:block;width:100%;height:auto;border-radius:14px}
+.kit-fig figcaption{margin-top:8px;font-size:.8rem;color:var(--muted)}
+
+/* FAQ */
+details{border-radius:16px;border:1px solid color-mix(in srgb,var(--line) 90%,transparent);box-shadow:var(--sh-sm);transition:box-shadow .25s,border-color .25s}
+details:hover{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+details[open]{box-shadow:var(--sh-md)}
+summary{padding-block:18px}
+
+/* appel à l'action */
+.cta{border-radius:28px}
+
+/* formulaires et fenêtre de devis */
+input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea{border-radius:12px;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 18%,transparent)}
+.modal{border-radius:26px;box-shadow:0 40px 90px -30px rgba(2,6,23,.6)}
+.modal-backdrop{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+
+/* pied de page */
+footer{border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--surface-subtle) 60%,transparent))}
+footer a{text-decoration:none;color:var(--muted);transition:color .2s}
+footer a:hover{color:var(--accent)}
+
+@media (max-width:480px){nav.main .btn{white-space:nowrap;padding:8px 12px;font-size:.85rem}.brand{font-size:1.05rem;gap:8px}.brand .logo-img{width:34px;height:34px}}
+
+/* apparition progressive (activée par pro.js) */
+html.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .pf-card:hover,.stat-card:hover,.kit-card:hover,.offer.featured{transform:none}
+}

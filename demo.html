@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Démonstration interactive – Carte de fidélité Apple & Google Wallet | PassFidel</title>
+<meta name="description" content="Testez PassFidel en direct : configurez votre carte de fidélité, simulez le scan en caisse, envoyez une relance sur l’écran de verrouillage et consultez vos statistiques. Apple Wallet et Google Wallet.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Démonstration interactive – PassFidel">
+<meta property="og:description" content="Configurez une carte de fidélité Wallet, simulez la caisse, les relances et le suivi. Sans application.">
+<meta property="og:url" content="https://passfidel.fr/demo.html">
+<meta property="og:site_name" content="PassFidel">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="logo-passfidel.png">
+<link rel="canonical" href="https://passfidel.fr/demo.html">
+<link rel="icon" type="image/png" sizes="192x192" href="logo-passfidel.png">
+<link rel="apple-touch-icon" sizes="180x180" href="logo-passfidel.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo-passfidel.png" width="40" height="40" alt="Logo PassFidel" class="logo-img">PassFidel</a>
+  <nav class="main" aria-label="Navigation principale">
+    <a class="opt" href="index.html">Accueil</a>
+    <a class="opt" href="index.html#fonctionnement">Fonctionnement</a>
+    <a class="opt" href="index.html#tarifs">Tarifs</a>
+    <a class="opt" href="demo.html" aria-current="page">Démonstration</a>
+    <a class="opt" href="faq.html">FAQ</a>
+    <a class="btn accent sm" href="index.html#devis">Devis gratuit</a>
+    <button type="button" class="burger-btn" id="burger-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Mode clair / sombre">🌙</button>
+  </nav>
+</div>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <a href="index.html">Accueil</a>
+  <a href="index.html#fonctionnement">Fonctionnement</a>
+  <a href="index.html#tarifs">Tarifs</a>
+  <a href="demo.html">Démonstration</a>
+  <a href="faq.html">FAQ</a>
+</div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="d-hero">
+    <p class="label">Démonstration interactive</p>
+    <h1>Vivez PassFidel comme vos clients et votre équipe</h1>
+    <p>Cinq étapes, un seul simulateur : créez votre carte, distribuez-la, validez des passages en caisse, envoyez une relance et lisez vos statistiques. Rien n’est enregistré : tout se passe dans votre navigateur.</p>
+  </div>
+
+  <nav class="d-steps" id="d-steps" aria-label="Étapes de la démonstration">
+    <button type="button" class="d-step on" data-step="1"><span>1</span>Configurer</button>
+    <button type="button" class="d-step" data-step="2"><span>2</span>Distribuer</button>
+    <button type="button" class="d-step" data-step="3"><span>3</span>Encaisser</button>
+    <button type="button" class="d-step" data-step="4"><span>4</span>Relancer</button>
+    <button type="button" class="d-step" data-step="5"><span>5</span>Suivre</button>
+  </nav>
+
+  <div class="d-grid">
+    <div>
+      <!-- ÉTAPE 1 -->
+      <section class="d-panel on" data-step="1" aria-labelledby="t1">
+        <h2 id="t1">1. Configurez votre carte</h2>
+        <p class="d-lead">Choisissez le nom, la récompense, les couleurs et la mécanique. La carte du téléphone se met à jour en direct.</p>
+        <div class="d-card">
+          <div class="d-field"><span class="d-l">Exemples rapides</span><div class="d-row" id="d-presets"></div></div>
+          <div class="d-field"><label for="d-shop">Nom du commerce</label><input class="d-in" id="d-shop" maxlength="26" autocomplete="off"></div>
+          <div class="d-field"><label for="d-reward">Récompense offerte</label><input class="d-in" id="d-reward" maxlength="34" autocomplete="off"></div>
+        </div>
+        <div class="d-card">
+          <div class="d-field"><span class="d-l">Mécanique</span>
+            <div class="d-seg" id="d-type" role="group" aria-label="Type de programme"><button type="button" data-v="stamps" aria-pressed="true">Tampons</button><button type="button" data-v="points" aria-pressed="false">Points (1 € = 1 point)</button></div></div>
+          <div class="d-field" id="d-goalbox"><span class="d-l">Nombre de tampons pour la récompense</span>
+            <div class="d-seg" id="d-goal" role="group" aria-label="Nombre de tampons"><button type="button" data-v="6">6</button><button type="button" data-v="8">8</button><button type="button" data-v="10">10</button><button type="button" data-v="12">12</button></div></div>
+          <label class="d-check"><input type="checkbox" id="d-welcome" checked><span>Cadeau de bienvenue : le premier tampon est offert à l’inscription</span></label>
+        </div>
+        <div class="d-card">
+          <div class="d-field"><span class="d-l">Couleur</span><div class="d-row" id="d-colors"></div></div>
+          <div class="d-field"><span class="d-l">Fond de la carte</span>
+            <div class="d-seg" id="d-bg" role="group" aria-label="Fond"><button type="button" data-v="uni">Uni</button><button type="button" data-v="gradient" aria-pressed="true">Dégradé</button><button type="button" data-v="motif">Motif</button></div></div>
+          <div class="d-field"><span class="d-l">Logo</span><div class="d-row" id="d-emojis"></div></div>
+        </div>
+        <div class="d-nav"><span class="d-hint">Astuce : touchez Apple Wallet ou Google Wallet au-dessus du téléphone.</span><button type="button" class="btn accent" data-go="2">Étape suivante →</button></div>
+      </section>
+
+      <!-- ÉTAPE 2 -->
+      <section class="d-panel" data-step="2" aria-labelledby="t2">
+        <h2 id="t2">2. Distribuez la carte en un scan</h2>
+        <p class="d-lead">Le chevalet est posé en caisse. Le client scanne avec l’appareil photo de son téléphone, sans rien installer.</p>
+        <div class="d-card">
+          <div class="d-easel-wrap">
+            <div class="d-easel" aria-hidden="true"><span class="label" style="font-size:.6rem">Chevalet de caisse</span><b id="d-easel-shop"></b><div class="d-qr" id="d-easel-qr"></div><small>Scannez avec l’appareil photo de votre téléphone</small></div>
+            <div>
+              <ol class="d-flow" id="d-flow">
+                <li data-f="0"><span>1</span>Le client pointe l’appareil photo vers le QR code</li>
+                <li data-f="1"><span>2</span>Il touche « Ajouter » à son Wallet</li>
+                <li data-f="2"><span>3</span>La carte apparaît dans son téléphone</li>
+              </ol>
+              <div class="d-row" style="margin-top:18px"><button type="button" class="btn accent" id="d-add">Simuler le scan du client</button><span class="d-hint" id="d-add-note">Durée réelle : environ 8 secondes.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="d-card"><h3>Ce que reçoit votre commerce</h3><p class="d-hint">Un kit comptoir prêt à imprimer (chevalet A5 et sticker vitrine en PDF haute définition), livré avec votre carte en 48 h.</p></div>
+        <div class="d-nav"><button type="button" class="btn ghost" data-go="1">← Retour</button><button type="button" class="btn accent" data-go="3">Étape suivante →</button></div>
+      </section>
+
+      <!-- ÉTAPE 3 -->
+      <section class="d-panel" data-step="3" aria-labelledby="t3">
+        <h2 id="t3">3. Validez les passages en caisse</h2>
+        <p class="d-lead">Un scan, et la carte du client se met à jour sur son téléphone. Essayez avec Camille, dont le téléphone est à droite, ou avec les autres clients.</p>
+        <div class="d-tablet">
+          <div class="d-tablet-head"><b id="d-tab-shop">Caisse</b><span class="d-live">En ligne</span></div>
+          <div class="d-tablet-body">
+            <div class="d-scanbox">
+              <div class="d-field" id="d-amount-box" hidden><label for="d-amount">Montant du ticket (€)</label><input class="d-in" id="d-amount" type="number" min="1" max="500" step="0.5" value="8" inputmode="decimal"></div>
+              <button type="button" class="btn accent" id="d-scan">Scanner la carte de Camille</button>
+            </div>
+            <div class="d-field" style="margin:0"><label for="d-search">Rechercher un client</label><input class="d-in" id="d-search" placeholder="Nom ou téléphone" autocomplete="off"></div>
+            <ul class="d-clients" id="d-clients"></ul>
+          </div>
+        </div>
+        <div class="d-card" style="margin-top:16px"><h3>Historique de la caisse</h3><ul class="d-log" id="d-log"></ul></div>
+        <div class="d-nav"><button type="button" class="btn ghost" data-go="2">← Retour</button><button type="button" class="btn accent" data-go="4">Étape suivante →</button></div>
+      </section>
+
+      <!-- ÉTAPE 4 -->
+      <section class="d-panel" data-step="4" aria-labelledby="t4">
+        <h2 id="t4">4. Relancez au bon moment</h2>
+        <p class="d-lead">Choisissez un scénario, adaptez le message et envoyez-le : il arrive sur l’écran de verrouillage du client.</p>
+        <div class="d-card">
+          <div class="d-tpl" id="d-tpl" role="group" aria-label="Scénarios de relance"></div>
+          <div class="d-field"><label for="d-msg">Message <span class="d-hint" id="d-count"></span></label><textarea class="d-in" id="d-msg" maxlength="160"></textarea>
+            <div class="d-vars" id="d-vars"><button type="button" data-v="{prénom}">{prénom}</button><button type="button" data-v="{commerce}">{commerce}</button><button type="button" data-v="{reste}">{reste}</button><button type="button" data-v="{récompense}">{récompense}</button></div></div>
+          <div class="d-field"><span class="d-l">Envoi</span>
+            <div class="d-seg" id="d-when" role="group" aria-label="Moment d’envoi"><button type="button" aria-pressed="true">Maintenant</button><button type="button" aria-pressed="false">Ce soir à 18 h</button><button type="button" aria-pressed="false">Demain à 9 h</button></div></div>
+          <div class="d-aud" id="d-aud"></div>
+        </div>
+        <div class="d-card"><h3>Aperçu pour Camille</h3><div class="d-prev" id="d-prev"></div></div>
+        <div class="d-nav"><button type="button" class="btn ghost" data-go="3">← Retour</button><div class="d-row"><button type="button" class="btn accent" id="d-send">Envoyer la relance</button><button type="button" class="btn ghost" data-go="5">Étape suivante →</button></div></div>
+      </section>
+
+      <!-- ÉTAPE 5 -->
+      <section class="d-panel" data-step="5" aria-labelledby="t5">
+        <h2 id="t5">5. Suivez votre fidélité</h2>
+        <p class="d-lead">Tout ce que vous avez simulé alimente ce tableau de bord. Dans votre vraie carte, ces données sont celles de vos clients.</p>
+        <div class="d-kpis" id="d-kpis"></div>
+        <div class="d-card"><h3>Passages des 7 derniers jours</h3><div class="d-chart" id="d-chart"></div></div>
+        <div class="d-card"><h3>Vos clients les plus fidèles</h3><ul class="d-top3" id="d-top"></ul></div>
+        <div class="d-row"><button type="button" class="btn ghost sm" id="d-csv">Exporter le fichier client (CSV)</button><button type="button" class="btn ghost sm" id="d-reset">Remettre la démonstration à zéro</button></div>
+        <div class="d-final" style="margin-top:26px"><h3>Prêt à lancer votre carte, prête en 48 h ?</h3><div class="d-row"><a class="btn accent" href="index.html#devis">Demander un devis gratuit</a><a class="btn ghost" href="index.html#tarifs">Voir les tarifs</a></div></div>
+        <div class="d-nav"><button type="button" class="btn ghost" data-go="4">← Retour</button></div>
+      </section>
+    </div>
+
+    <!-- TÉLÉPHONE -->
+    <aside class="d-stage" aria-label="Téléphone du client">
+      <div class="d-top"><div class="d-seg" id="d-wallet" role="group" aria-label="Type de Wallet"><button type="button" data-v="apple" aria-pressed="true">Apple Wallet</button><button type="button" data-v="google" aria-pressed="false">Google Wallet</button></div></div>
+      <div class="d-phone" id="d-phone" data-screen="wallet" data-wallet="apple">
+        <div class="d-status"><span id="d-time">9:41</span><span id="d-wname">5G</span></div>
+        <div class="d-screen d-s-wallet"><div class="d-wtitle" id="d-wtitle">Wallet</div><div class="d-peek"></div><div class="d-peek"></div><div id="d-pass"></div></div>
+        <div class="d-screen d-s-camera"><div class="d-vf"><span id="d-cam-qr"></span><div class="d-beam"></div></div><p>Pointez l’appareil photo vers le QR code du chevalet</p></div>
+        <div class="d-screen d-s-lock"><div class="d-lock-time">9:41</div><div class="d-lock-date">Écran de verrouillage</div><div class="d-notifs" id="d-notifs"></div></div>
+        <div class="d-sheet" id="d-sheet"><div class="d-sheet-head"><span class="d-logo" id="d-sheet-logo">🥐</span><div><b id="d-sheet-shop"></b><small>Carte de fidélité</small></div></div><button type="button" class="d-wbtn" id="d-wbtn" tabindex="-1"><span class="ap">Ajouter à Apple Wallet</span><span class="gg">Ajouter à Google Wallet</span></button></div>
+        <div class="d-toast" id="d-toast" role="status"></div>
+        <div class="d-confetti" id="d-confetti" aria-hidden="true"></div>
+      </div>
+      <p class="d-cap" id="d-cap" role="status">Le téléphone de Camille, cliente de votre commerce.</p>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo-passfidel.png" width="40" height="40" alt="Logo PassFidel" class="logo-img">PassFidel</a>
+  <p>Cartes de fidélité digitales à Cambrai, dans le Nord (59) et les Hauts-de-France — <a href="#" data-email></a></p>
+  <p><a href="index.html">Accueil</a> — <a href="faq.html">FAQ</a> — <a href="mentions-legales.html">Mentions légales</a> — © <span id="year">2026</span> PassFidel</p>
+</div></footer>
+
+<script src="demo.js"></script>
+<script src="pro.js" defer></script>
+</body>
+</html>
